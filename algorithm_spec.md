@@ -11,7 +11,7 @@
 
 The FitExpert Measurement-to-Specification Matching Algorithm is the core computational engine of the FitExpert AI system. It takes three inputs — customer measurements, garment specification data, and fabric type — and produces a single deterministic sizing verdict with an explanation.
 
-The algorithm is designed around two principles that do not exist in any known prior fashion sizing AI system:
+The algorithm uses two principles:
 
 1. **Fabric-aware tolerance** — the acceptable deviation from garment spec varies based on how much the fabric stretches
 2. **Return-policy-aware decision bias** — when a customer is borderline, the algorithm biases toward the safer size, accounting for the financial and logistical cost of a return
@@ -70,9 +70,9 @@ The stretch factor represents additional tolerance in inches that a garment can 
 
 ```python
 if runs_small == True:
-    adjusted_bust  = customer_bust  - 0.5
-    adjusted_waist = customer_waist - 0.5
-    adjusted_hips  = customer_hips  - 0.5
+    adjusted_bust  = customer_bust  + 0.5
+    adjusted_waist = customer_waist + 0.5
+    adjusted_hips  = customer_hips  + 0.5
 else:
     adjusted_bust  = customer_bust
     adjusted_waist = customer_waist
