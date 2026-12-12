@@ -22,8 +22,8 @@ The same measurements produce **SIZE UP · S** under the conservative policy and
 
 The thresholds are illustrative. Tests cover the policy switch, measurement correction, mixed proportions, fabric tolerance, the largest size and invalid input.
 
-## Design notes
+## Visual walkthrough
 
-The [original algorithm](algorithm_spec.md), [system architecture](system_architecture.md), [QA scenarios](qa_test_scenarios.md) and [paper draft](paper_draft.md) document the research. The executable example adds an explicit REVIEW outcome for ambiguous cases. The research scenarios and production measurements are separate from the automated tests here.
+Run `python demo.py` and open `sizing-demo.html` locally. Four synthetic examples compare both policies side by side using the same Python function as the CLI. The final pair changes only the fabric, showing when a stylist review becomes a fit risk.
 
-[Lavan Kumar Gajula](https://github.com/lavankumargajula9) · [LinkedIn](https://www.linkedin.com/in/lavan-gajula-a70a7b1a0/)
+[Decision logic](fitexpert.py) · [Automated tests](test_fitexpert.py) · [Lavan Kumar Gajula](https://github.com/lavankumargajula9)
